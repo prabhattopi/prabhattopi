@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prabhat Singh</h1>
-<h3 align="center">Full-Stack Developer | MERN Stack | AWS | PostgreSQL | AI-Powered Product Builder</h3>
+<h3 align="center">Full-Stack Developer • MERN • AWS • PostgreSQL • AI-Driven Products</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prabhattopi&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="profile views" />
@@ -7,42 +7,29 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Full-Stack+Developer;MERN+%7C+AWS+%7C+PostgreSQL;Building+Scalable+Web+Applications;Exploring+AI-Powered+Products" alt="typing intro" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Building+Modern+Web+Products;MERN+%7C+AWS+%7C+PostgreSQL;Shipping+Scalable+User+Experiences;Exploring+AI+for+Real+Use+Cases" alt="typing intro" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Full-Stack Web Developer** with **3+ years of experience** building scalable, modern, and user-focused web applications.
+I'm a full-stack developer focused on building fast, scalable, and clean user-first products.
 
-I work primarily with the **MERN stack**, **AWS**, and **PostgreSQL**, and I’m also exploring **AI-powered product development** to build smarter digital experiences.
-
-I enjoy transforming ideas into real products with a strong focus on:
-- scalable architecture
-- clean code
-- performance
-- modern UI/UX
-- practical problem solving
+- 🔭 Building modern web applications end-to-end
+- 🌱 Deepening expertise in advanced React patterns, backend architecture, and AI integrations
+- 🤝 Open to collaboration on impactful products
+- 💬 Ask me about MERN, APIs, system design basics, and practical product development
 
 ---
 
-## 💼 Professional Snapshot
+## 💼 Snapshot
 
 - 💼 Full-Stack Developer
 - 🏢 Associated publicly with **Prameya Consulting**
-- 📍 Based in **Guwahati, Assam, India**
+- 📍 Guwahati, Assam, India
 - 🎓 Learning journey shaped through **Masai School**
-- 🎥 I also share content on **YouTube**
-
----
-
-## 🔭 Current Focus
-
-- 🔭 Currently building **Full Stack YouTube Clone**
-- 🌱 Currently learning **MongoDB, Express, React, Node.js**
-- 🤖 Exploring **AI-powered applications and integrations**
-- 💬 Ask me about **HTML, CSS, JavaScript, MERN, DSA, APIs, and Soft Skills**
+- 🎥 Sharing content on **YouTube**
 
 ---
 
@@ -63,14 +50,9 @@ I enjoy transforming ideas into real products with a strong focus on:
   <img src="https://skillicons.dev/icons?i=nodejs,express" alt="backend" />
 </p>
 
-### Database & Cloud
+### Data, Cloud & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,redis,firebase,aws" alt="database and cloud" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,cypress" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,redis,firebase,aws,git,github,postman,figma,cypress" alt="data cloud and tools" />
 </p>
 
 ---
@@ -88,11 +70,11 @@ I enjoy transforming ideas into real products with a strong focus on:
 
 ## 🚀 Featured Projects
 
-- **Full Stack YouTube Clone** — full-stack video platform experience
-- **Recipe App** — practical product implementation
-- **CRUD App** — record management utility
-- **Clockify Clone** — productivity/time-tracking inspired build
-- **Pizza Delivery App** — modern ordering workflow project
+- **Full Stack YouTube Clone** — video platform experience with full-stack architecture
+- **Recipe App** — practical full-stack product implementation
+- **CRUD App** — record management utility app
+- **Clockify Clone** — productivity and time-tracking inspired build
+- **Pizza Delivery App** — modern ordering and delivery workflow
 
 ---
 
@@ -148,7 +130,7 @@ I enjoy transforming ideas into real products with a strong focus on:
 
 ## ⚡ Fun Fact
 
-I transformed my journey into tech through intensive learning, discipline, and hands-on building — and I’m always pushing toward the next level.
+I transformed my journey into tech through intensive learning, discipline, and hands-on building—and I keep leveling up with every project.
 
 ---
 
@@ -161,4 +143,3 @@ I transformed my journey into tech through intensive learning, discipline, and h
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/prabhattopi/prabhattopi/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-``
