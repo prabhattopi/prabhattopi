@@ -80,7 +80,7 @@ I enjoy transforming ideas into real products with a strong focus on:
 - 👨‍💻 **Portfolio:** [prabhattopi.github.io](https://prabhattopi.github.io/)
 - 📄 **Resume:** [View Resume](https://drive.google.com/file/d/1ojBP3Z_6eDvrtdFvISdSbC7xX8XfMsah/view?usp=sharing)
 - 📝 **Blog:** [medium.com/@topi9864](https://medium.com/@topi9864)
-- 💼 **LinkedIn:** [Prabhat Singh](https://www.linkedin.com/in/prabhat-singh-71296721b/)
+- 💼 **LinkedIn:** [Prabhat Singh](https://www.linkedin.com/in/prabhat-ranjan-singh-71296721b/)
 - 📧 **Email:** topi9864@gmail.com
 - 🎥 **YouTube:** [Numerical wallah](https://www.youtube.com/@numericalwallah9174)
 
