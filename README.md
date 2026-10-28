@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-I'm a **Full-Stack Web Developer** with **3+ years of experience** building scalable, modern, and user-focused web applications.
+I'm a **Full-Stack Web Developer** with **4+ years of experience** building scalable, modern, and user-focused web applications.
 
 I work primarily with the **MERN stack**, **AWS**, and **PostgreSQL**, and I’m also exploring **AI-powered product development** to build smarter digital experiences.
 
