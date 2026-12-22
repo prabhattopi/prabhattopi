@@ -1,93 +1,100 @@
-<!-- ╭──────────────────────────────────────────────────────────────╮ -->
-<!-- │                 PRABHAT RANJAN SINGH · PROFILE README                │ -->
-<!-- ╰──────────────────────────────────────────────────────────────╯ -->
+<!--
+  PRABHAT RANJAN SINGH · GitHub Profile README
+  Single-file setup: every visual below is loaded from a public URL.
+  No local assets folder or GitHub Actions workflow is required.
+-->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,45:0F4C81,100:6D28D9&height=250&section=header&text=PRABHAT%20SINGH&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=FULL-STACK%20ENGINEER%20%7C%20AI%20PRODUCT%20BUILDER&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Prabhat Singh — Full-Stack Engineer and AI Product Builder" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:050816,45:0B3B63,100:6D28D9&text=PRABHAT%20RANJAN%20SINGH&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%7C%20AI%20PRODUCT%20BUILDER&descAlignY=60&descSize=17&animation=twinkling"
+    width="100%"
+    alt="Prabhat Ranjan Singh — Full-Stack Engineer and AI Product Builder"
+  />
 </p>
 
-<table align="center" border="0">
-  <tr>
-    <td width="68%" valign="middle">
-      <h2>Hey there, I'm Prabhat 👋</h2>
-      <h3> I build products from first idea to production.</h3>
-      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=67E8F9&vCenter=true&width=670&lines=Full-Stack+Engineering+%7C+AI-Powered+Products;React+%7C+Next.js+%7C+Node.js+%7C+Python;Cloud+Architecture+%7C+Real-Time+Systems;From+first+commit+to+deployment" alt="Animated developer tagline" />
-      <p>
-        <b>4+ years</b> building modern, scalable web applications and AI-powered experiences.<br/>
-        I enjoy owning the full journey: architecture, UI, APIs, databases, cloud infrastructure, and deployment.
-      </p>
-      <p>
-        📍 Guwahati, Assam, India · 🌍 Open to remote collaboration
-      </p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./assets/dev-orb.gif" width="245" alt="Animated glowing code orb" />
-    </td>
-  </tr>
-</table>
+<h2 align="center">Hey, I'm Prabhat Ranjan Singh 👋</h2>
+<h3 align="center">I turn ambitious ideas into production-ready products.</h3>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=700&color=67E8F9&center=true&vCenter=true&width=850&lines=Full-Stack+Engineering+%E2%9A%A1+AI+Product+Development;React+%7C+Next.js+%7C+Node.js+%7C+Python;Cloud+Architecture+%7C+Real-Time+Systems;From+first+commit+to+production+deployment"
+    alt="Animated developer tagline"
+  />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Animated coding GIF" />
+</p>
 
 <p align="center">
   <a href="https://github.com/prabhattopi"><img src="https://img.shields.io/github/followers/prabhattopi?label=GitHub%20Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=prabhattopi&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile views" />
-  <a href="https://devpost.com/prabhattopi"><img src="https://img.shields.io/badge/Devpost-Explore%20my%20builds-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost portfolio" /></a>
-  <a href="https://leetcode.com/u/praioewjrlksdjfsdjiofs/"><img src="https://img.shields.io/badge/LeetCode-View%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
+  <a href="https://devpost.com/prabhattopi"><img src="https://img.shields.io/badge/DEVPOST-Explore%20my%20builds-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost profile" /></a>
+  <a href="https://leetcode.com/u/praioewjrlksdjfsdjiofs/"><img src="https://img.shields.io/badge/LEETCODE-View%20live%20stats-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
 </p>
 
 ---
 
-## ⚡ What I Do
+## ⚡ About Me
 
-I'm a **Full-Stack Developer at Prameya Consulting**, focused on turning ideas into useful, production-ready software. I like working across the stack instead of staying inside one layer — from shaping the product and designing the architecture to building the experience, integrating services, and shipping it.
+I'm a **Full-Stack Developer with 4+ years of experience**, building scalable web applications, AI-powered products, real-time systems, and thoughtful user experiences.
 
-**Things I enjoy building:**
+I enjoy owning the complete development journey — understanding the problem, shaping the architecture, building the frontend and backend, integrating services, and taking products through deployment.
 
-- 🤖 AI-powered products, agent workflows, and practical LLM integrations
-- ⚡ Real-time dashboards, streaming interfaces, and event-driven features
-- 🧱 Reliable APIs, backend services, and data-heavy applications
-- ☁️ Cloud deployments, automation, and scalable application architecture
-- 📱 Cross-platform experiences with React Native and Expo
+- 💻 **What I do:** Full-stack engineering, AI integrations, APIs, real-time applications, and cloud deployments.
+- 🧠 **How I work:** Product-first thinking, practical problem-solving, clean architecture, and continuous iteration.
+- 📍 **Based in:** Guwahati, Assam, India.
+- 🌍 **Open to:** Remote opportunities and interesting product collaborations.
 
----
+## 🚀 Latest Builds & Experiments
 
-## 🚀 Recent Builds & Experiments
+A selection of my latest public Devpost projects. The links open the actual project write-ups, and my [Devpost profile](https://devpost.com/prabhattopi) has the complete, current list.
 
-<p align="center"><i>A few recent public builds from GitHub and Devpost — tap a project to explore the implementation.</i></p>
-
-<table align="center">
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎬 <a href="https://devpost.com/software/cinevault-ai-on-device-video-intelligence-for-creators">CineVault AI</a></h3>
-      <p>On-device video intelligence for creators. Indexes 4K footage and speech locally, then exports timeline-ready markers for editing workflows — without sending media to the cloud.</p>
-      <p><img src="https://img.shields.io/badge/Edge%20AI-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/Video%20Tooling-5B4BDB?style=flat-square" /> <img src="https://img.shields.io/badge/Privacy--First-166534?style=flat-square" /></p>
+      <h3>🔥 <a href="https://devpost.com/software/pyrowatch-mrf-hazard-early-warning-engine">PyroWatch</a></h3>
+      <p>Browser-edge AI early-warning system for material recovery facilities. Detects hazardous items on recycling lines, runs inference locally, and provides real-time alerts with DuckDB-WASM audit analytics.</p>
+      <p><img src="https://img.shields.io/badge/Edge%20AI-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/MediaPipe-4285F4?style=flat-square" /> <img src="https://img.shields.io/badge/DuckDB-WASM-FFF000?style=flat-square" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🕵️ <a href="https://devpost.com/software/darkpattern-x-ray">DarkPattern X-Ray</a></h3>
-      <p>An AI-powered UI auditor that spots subscription traps, drip pricing, and manipulative interface patterns with visual overlays and actionable notices.</p>
-      <p><img src="https://img.shields.io/badge/AI%20Vision-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/UX%20Safety-166534?style=flat-square" /></p>
+      <h3>🌏 <a href="https://devpost.com/software/bhashabridge-code-switching-concept-unlocker">BhashaBridge</a></h3>
+      <p>A multilingual learning tool that makes dense STEM concepts easier to understand through Hinglish, Marathi-English, Bangla-English, and Tamil-English explanations, examples, audio, and quick quizzes.</p>
+      <p><img src="https://img.shields.io/badge/EdTech-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/Gemini%20AI-5B4BDB?style=flat-square" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://devpost.com/software/arbitragepulse-autonomous-e-commerce-pricing-agent">ArbitragePulse</a></h3>
-      <p>An autonomous e-commerce pricing agent designed to compare market signals, surface opportunities, and apply profit guardrails with auditable decisions.</p>
-      <p><img src="https://img.shields.io/badge/Agentic%20AI-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Automation-5B4BDB?style=flat-square" /></p>
+      <h3>📖 <a href="https://devpost.com/software/neuroread-adaptive-lens">NeuroRead — Adaptive Lens</a></h3>
+      <p>A privacy-first reading studio and browser extension that adapts dense text for improved reading comfort, using on-device signals and adjustable reading controls.</p>
+      <p><img src="https://img.shields.io/badge/Privacy--First-166534?style=flat-square" /> <img src="https://img.shields.io/badge/Browser%20Extension-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/On--Device%20AI-5B4BDB?style=flat-square" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌋 <a href="https://devpost.com/software/quakesense-3d-seismic-wave-structural-resonance-lab">QuakeSense</a></h3>
+      <p>An interactive 3D seismic and structural-resonance lab that streams earthquake data, simulates building response, and explores tuned mass dampers with AI-assisted diagnostics.</p>
+      <p><img src="https://img.shields.io/badge/3D%20Simulation-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/USGS%20Data-166534?style=flat-square" /> <img src="https://img.shields.io/badge/Gemini%20AI-5B4BDB?style=flat-square" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://devpost.com/software/qnx-lens-8vrsza">QNX-Lens</a></h3>
+      <p>An AI-native tooling concept for QNX OS 8.0, combining kernel trace flamegraphs, message-passing IPC profiling, and a read-only MCP copilot.</p>
+      <p><img src="https://img.shields.io/badge/Systems%20Engineering-0B7285?style=flat-square" /> <img src="https://img.shields.io/badge/MCP-5B4BDB?style=flat-square" /> <img src="https://img.shields.io/badge/Observability-166534?style=flat-square" /></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧭 <a href="https://github.com/prabhattopi/use-geo-sync">use-geo-sync</a></h3>
-      <p>An offline-first React Native and Expo location-sync toolkit with background permission handling, a local queue, and automatic batch syncing after connectivity returns.</p>
+      <p>An open-source, offline-first React Native and Expo location-sync toolkit with background permission handling, a local queue, and automatic batch syncing when connectivity returns.</p>
       <p><img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo" /> <img src="https://img.shields.io/badge/Offline--First-166534?style=flat-square" /></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://devpost.com/prabhattopi"><img src="https://img.shields.io/badge/⚡%20MORE%20BUILDS-Explore%20all%20Devpost%20projects-6D28D9?style=for-the-badge" alt="Explore all Devpost projects" /></a>
-  <a href="https://github.com/prabhattopi?tab=repositories"><img src="https://img.shields.io/badge/⌘%20OPEN%20SOURCE-Browse%20GitHub%20repositories-0F4C81?style=for-the-badge" alt="Browse GitHub repositories" /></a>
+  <a href="https://devpost.com/prabhattopi"><img src="https://img.shields.io/badge/⚡%20MORE%20PROJECTS-Explore%20my%20Devpost-6D28D9?style=for-the-badge" alt="Explore all Devpost projects" /></a>
+  <a href="https://github.com/prabhattopi?tab=repositories"><img src="https://img.shields.io/badge/⌘%20OPEN%20SOURCE-Browse%20repositories-0F4C81?style=for-the-badge" alt="Browse GitHub repositories" /></a>
 </p>
 
----
-
-## 🧰 Tech Arsenal
+## 🧰 Tech Stack
 
 <p align="center"><b>Languages</b></p>
 <p align="center">
@@ -97,12 +104,12 @@ I'm a **Full-Stack Developer at Prameya Consulting**, focused on turning ideas i
 <p align="center"><b>Frontend & Mobile</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,sass&perline=8" alt="React, Next.js, Redux, Tailwind, Bootstrap, Sass" />
-  <br/>
+  <br />
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo" />
 </p>
 
-<p align="center"><b>Backend, Data & Cloud</b></p>
+<p align="center"><b>Backend, Databases & Cloud</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,postgresql,redis,firebase,aws,docker&perline=8" alt="Node.js, Express, Flask, MongoDB, PostgreSQL, Redis, Firebase, AWS, Docker" />
 </p>
@@ -112,9 +119,7 @@ I'm a **Full-Stack Developer at Prameya Consulting**, focused on turning ideas i
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,linux&perline=8" alt="Git, GitHub, Postman, Figma, VS Code, Linux" />
 </p>
 
----
-
-## 📊 Live Developer Activity
+## 📈 GitHub Activity
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=prabhattopi&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
@@ -129,7 +134,7 @@ I'm a **Full-Stack Developer at Prameya Consulting**, focused on turning ideas i
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=prabhattopi&bg_color=0d1117&color=79d7ff&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="96%" />
 </p>
 
-### 🧩 LeetCode — live problem-solving snapshot
+## 🧠 LeetCode — Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/u/praioewjrlksdjfsdjiofs/">
@@ -141,27 +146,16 @@ I'm a **Full-Stack Developer at Prameya Consulting**, focused on turning ideas i
   <a href="https://leetcode.com/u/praioewjrlksdjfsdjiofs/"><img src="https://img.shields.io/badge/OPEN%20LEETCODE-View%20current%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Open LeetCode profile" /></a>
 </p>
 
----
+## 🏆 Beyond the Code
 
-## 🐍 Contribution Snake
+I enjoy building for hackathons, exploring new ideas, and turning experiments into usable products. You can find my latest submissions, demos, and project write-ups on **[Devpost](https://devpost.com/prabhattopi)**.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhattopi/prabhattopi/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prabhattopi/prabhattopi/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/prabhattopi/prabhattopi/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
-## 🤝 Let's Connect
+## 🤝 Connect & Collaborate
 
 <p align="center">
-  <a href="https://prabhattopi.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-0F4C81?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://prabhattopi.github.io/"><img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-0F4C81?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/prabhat-ranjan-singh-71296721b/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://devpost.com/prabhattopi"><img src="https://img.shields.io/badge/Devpost-Hackathon%20projects-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" /></a>
-  <a href="https://leetcode.com/u/praioewjrlksdjfsdjiofs/"><img src="https://img.shields.io/badge/LeetCode-Solve%20with%20me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://devpost.com/prabhattopi"><img src="https://img.shields.io/badge/Devpost-My%20projects-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" /></a>
 </p>
 
 <p align="center">
