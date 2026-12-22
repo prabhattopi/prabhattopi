@@ -119,11 +119,11 @@ A selection of my latest public Devpost projects. The links open the actual proj
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,linux&perline=8" alt="Git, GitHub, Postman, Figma, VS Code, Linux" />
 </p>
 
-## 📈 GitHub Activity
+## 📈 GitHub Stats & Contributions
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=prabhattopi&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhattopi&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=prabhattopi&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&hide=contribs&cache_seconds=86400" alt="GitHub profile statistics (contributions hidden to avoid flaky commit-count requests)" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhattopi&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&cache_seconds=86400" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -131,8 +131,15 @@ A selection of my latest public Devpost projects. The links open the actual proj
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prabhattopi&bg_color=0d1117&color=79d7ff&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="96%" />
+  <a href="https://github.com/prabhattopi?tab=overview#js-contributions-graph">
+    <img src="https://img.shields.io/badge/VIEW-GitHub%20Contribution%20Calendar-238636?style=for-the-badge&logo=github&logoColor=white" alt="View native GitHub contribution calendar" />
+  </a>
+  <a href="https://github.com/prabhattopi?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-Public%20Repositories-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
+  </a>
 </p>
+
+<p align="center"><sub>The contribution calendar opens on GitHub itself, avoiding a third-party graph service that can intermittently fail to load.</sub></p>
 
 ## 🧠 LeetCode — Problem Solving
 
